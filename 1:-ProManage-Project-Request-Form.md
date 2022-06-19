@@ -1,4 +1,4 @@
-### # This section will walkthrough the form which the customer's would fill out when requesting the application  
+### This section will walkthrough the form which the customer's would fill out when requesting the application  
 
 **This page is the cover and gives a brief tutorial on how to fill out the form.**
 
