@@ -8,7 +8,8 @@
 ![image](https://user-images.githubusercontent.com/63587533/173184757-8f48e0a1-cefd-435a-bbe8-ad2e50c9be00.png)
 
 
-**This page asks the customer details regarding the tasks within the project, asks if they want a customised Kanban and if their project has subjects**
+**This page asks the customer details regarding the tasks within the project, asks if they want a customised Kanban 
+and if their project has subjects**
 ![image](https://user-images.githubusercontent.com/63587533/173184873-01cdb4b0-0a11-4127-83d0-12f032a1a07c.png)
 
 
