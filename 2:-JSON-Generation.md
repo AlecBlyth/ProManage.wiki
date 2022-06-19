@@ -1,4 +1,4 @@
-# JSON Generation
+# Introduction 
 
 The JSON Generator being used for this project can be found [here](https://github.com/AlecBlyth/JSONCreator-UniWork)
 
