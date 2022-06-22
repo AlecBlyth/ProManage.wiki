@@ -41,7 +41,7 @@ An example construction company has filled out the form and provided us with the
 * Project Manager Username: Karl Benz
 * Client Username: N/A
 
-* Project Manager Contact: enz@<area>ConstructCorp.net 
+* Project Manager Contact: Benz@<area>ConstructCorp.net 
 * Client Contact: N/A 
 
 ## Software 
