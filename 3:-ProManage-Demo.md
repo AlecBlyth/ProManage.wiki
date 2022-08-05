@@ -130,3 +130,37 @@ Figure 17: Chat functionality between Admin and regular user.
 
 Figure 18: Task viewer feature for regular user 
 
+*** 
+
+![image](https://user-images.githubusercontent.com/63587533/183052015-0392f40c-bc5b-4d85-a3e3-b1c399bde842.png)
+
+Figure 19: Menu view for client user 
+
+***
+
+![7DeBfH1mwo](https://user-images.githubusercontent.com/63587533/183052475-b55e3597-e2ae-4690-ab70-0680336ec364.gif)
+
+Figure 20: Client Progress Screen (With changes, user in another instance moves task around in Kanban view)
+
+***
+
+![NVIDIA_Share_u1vXc4Ux7p](https://user-images.githubusercontent.com/63587533/183055106-a75e5705-c4aa-4a64-8319-939399ccf4c1.gif)
+
+Figure 21: Client and Admin view - Client requests new feature 
+
+![NVIDIA_Share_L2l4kMvWoy](https://user-images.githubusercontent.com/63587533/183055406-08d8993d-1e67-4376-8b0e-ce1ade97d3d6.gif)
+
+Figure 21A: Admin declines or approves request, client and admin chat room is updated
+
+![NVIDIA_Share_AOnat0Zbtz](https://user-images.githubusercontent.com/63587533/183055483-001d1d1d-8ae5-4879-9ffb-9d4751387cf5.gif)
+
+Figure 21B: Admin and Client chat room.  
+
+***
+
+![tTLUXzWATz](https://user-images.githubusercontent.com/63587533/183055762-2f1e8b93-2045-4805-b438-271ff0dd3995.gif)
+
+Figure 22: End of Demo, Logout and exit program. 
+
+
+
