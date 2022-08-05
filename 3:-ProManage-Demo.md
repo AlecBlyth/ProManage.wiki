@@ -32,7 +32,17 @@ Figure 5: GIF of dynamic buttons which highlight when cursor hovers over button.
 
 ![image](https://user-images.githubusercontent.com/63587533/183038126-be7b0225-b009-4a92-8dc2-c0c4d474add7.png)
 
-Figure 6: Empty Kanban board (Uses software example project for labels)  
+Figure 6: Empty Kanban board (Uses software example project for labels) 
+
+![image](https://user-images.githubusercontent.com/63587533/183049652-285f4e04-61c0-4dd4-864f-c7b490f87356.png)
+
+Figure 6A: Kanban labels for medical project type 
+
+![image](https://user-images.githubusercontent.com/63587533/183049829-e4265ba9-5af8-4dce-87b8-269974d8d8e6.png)
+
+Figure 6B: Kanban labels for construction project type 
+
+***
 
 ![JxaUVdAAXD](https://user-images.githubusercontent.com/63587533/183038893-72a70224-f85b-45ba-8794-ebee3aca547a.gif)
 
@@ -43,6 +53,14 @@ Figure 7: Software Project Admin Logging in
 ![1I9cO9g24z](https://user-images.githubusercontent.com/63587533/183041193-ead04ba6-edff-47d9-a58c-33813c4179cf.gif)
 
 Figure 8: Admin creating new tasks
+
+![UOZI2kbFSM](https://user-images.githubusercontent.com/63587533/183051092-62248f30-f9f2-4286-8e5e-05cc00f702fa.gif)
+
+Figure 8A: Medical task editor/creator 
+
+![3Hgp1QFCXC](https://user-images.githubusercontent.com/63587533/183050525-341f7252-d8c0-4b9e-9bfc-c77cf37383ce.gif)
+
+Figure 8B: Construction task editor/creator  
 
 ***
 
@@ -80,6 +98,14 @@ Figure 13: Profile Editing
 
 Figure 14: User creation - ADMIN ONLY FEATURE 
 
+![xAhB92jjFy](https://user-images.githubusercontent.com/63587533/183051557-acb0f815-9b5d-473b-9d32-78685aa231ec.gif)
+
+Figure 14A: User creation/editor - Medical project 
+
+![31ubbhmYzR](https://user-images.githubusercontent.com/63587533/183050666-41c59f84-52fb-4f67-bf22-0c33b4ca3fcd.gif)
+
+Figure 14B: User creation/editor - Construction project  
+
 ***
 
 ![UOmqJyVlDU](https://user-images.githubusercontent.com/63587533/183046234-f3d0c6f3-2391-47db-872b-279ba81acd9e.gif)
@@ -99,3 +125,8 @@ Figure 16: Kanban functionality - Task Post it Note View update
 Figure 17: Chat functionality between Admin and regular user. 
 
 ***
+
+![VuA4hO1C2F](https://user-images.githubusercontent.com/63587533/183049070-0976a585-8028-4cdb-a0fb-395f36263fc5.gif)
+
+Figure 18: Task viewer feature for regular user 
+
