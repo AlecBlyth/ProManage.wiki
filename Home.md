@@ -8,7 +8,7 @@ This wiki is only designed to show what the finished project should be like. Som
 
 * ProManage Project Request Form
 * JSON Generation 
-* ProManage Demo with medical, construction and software projects. 
+* ProManage Demo with software project template (Will include views for medical and construction) 
 
 ## Cut features and possible additions 
 
