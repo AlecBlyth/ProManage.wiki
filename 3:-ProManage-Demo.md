@@ -1,4 +1,4 @@
-# ProManage Demo 
+# ProManage Demo using Software Project Database
 
 ![image](https://user-images.githubusercontent.com/63587533/183035237-75a68548-4a08-4a39-954b-f9dc81f15e6e.png)
 
